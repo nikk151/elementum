@@ -1,0 +1,153 @@
+.offer-section {
+  padding: 100px 0;
+  background-color: var(--color-white);
+  position: relative;
+}
+
+.decor-red-curve {
+  position: absolute;
+  top: -100px;
+  right: 0;
+  width: 300px;
+  height: 300px;
+  z-index: 0;
+  opacity: 0.8;
+}
+
+.offer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  position: relative;
+  z-index: 2;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.offer-header {
+  width: 100%;
+}
+
+.offer-title {
+  font-size: 5rem;
+  font-weight: 400;
+  line-height: 1.1;
+  color: #111;
+  letter-spacing: -2px;
+}
+
+.offer-title-line1 {
+  position: relative;
+  margin-bottom: 5px;
+}
+
+.offer-title-line2 {
+  position: relative;
+}
+
+.blob-mint {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+
+.blob-mint::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120%;
+  height: 90%;
+  background-color: #E2F0E7;
+  border-radius: 40px;
+  z-index: -1;
+}
+
+.offer-highlight-yellow {
+  position: relative;
+  display: inline-block;
+}
+
+.offer-scribble {
+  position: absolute;
+  bottom: -5px;
+  left: -5%;
+  width: 120%;
+  height: 15px;
+  z-index: -1;
+}
+
+.offer-services-wrapper {
+  width: 100%;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.services-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #e5e5e5;
+}
+
+.service-item {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  padding: 40px 0;
+  transition: all 0.3s ease;
+}
+
+.service-item:hover {
+  background-color: #fcfcfc;
+}
+
+.service-left {
+  display: flex;
+  flex-direction: column;
+  padding-right: 20px;
+}
+
+.service-subtitle-line {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+.service-center {
+  padding: 0 20px;
+}
+
+.service-title {
+  font-size: 2.2rem;
+  font-weight: 300;
+  letter-spacing: -1px;
+  color: #111;
+}
+
+.service-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.long-arrow {
+  transition: transform 0.3s ease;
+}
+
+.service-item:hover .long-arrow {
+  transform: translateX(10px);
+}
+
+@media (max-width: 768px) {
+  .offer-title { font-size: 3rem; }
+  .service-item {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .service-right {
+    justify-content: flex-start;
+  }
+}

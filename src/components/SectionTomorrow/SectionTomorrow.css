@@ -1,0 +1,157 @@
+.tomorrow-section {
+  padding: var(--space-4xl) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.tomorrow-container, .progress-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3xl);
+  margin-bottom: var(--space-5xl);
+}
+
+@media (min-width: 768px) {
+  .tomorrow-container, .progress-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.tomorrow-content, .progress-content {
+  flex: 1;
+  max-width: 500px;
+}
+
+.tomorrow-title, .progress-title {
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: var(--space-md);
+}
+
+.tomorrow-highlight {
+  position: relative;
+  display: inline-block;
+}
+
+.tomorrow-highlight::before {
+  content: '';
+  position: absolute;
+  top: 60%;
+  left: -5%;
+  width: 110%;
+  height: 8px;
+  background-color: var(--color-yellow);
+  z-index: -1;
+  transform: rotate(-2deg);
+}
+
+.tomorrow-subtitle, .progress-subtitle {
+  color: var(--color-gray-600);
+  margin-bottom: var(--space-xl);
+  font-size: var(--fs-md);
+}
+
+.read-more-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--color-black);
+  text-transform: uppercase;
+  font-size: var(--fs-sm);
+  letter-spacing: 1px;
+}
+
+.read-more-link svg {
+  transition: transform var(--transition-fast);
+}
+
+.read-more-link:hover svg {
+  transform: translateX(10px);
+}
+
+.tomorrow-image-wrapper, .progress-image-wrapper {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.tomorrow-blob-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px;
+  height: 300px;
+  background-color: var(--color-pink-light);
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  z-index: 0;
+  filter: blur(20px);
+  animation: float 8s ease-in-out infinite;
+}
+
+.tomorrow-image-circle, .progress-image-circle {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+  border: 10px solid var(--color-white);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  transition: transform var(--transition-slow);
+}
+
+.tomorrow-image-circle:hover, .progress-image-circle:hover {
+  transform: scale(1.05);
+}
+
+.tomorrow-image-circle img, .progress-image-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tomorrow-red-triangle {
+  position: absolute;
+  top: 10%;
+  right: 15%;
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-bottom: 34px solid var(--color-red);
+  transform: rotate(45deg);
+  z-index: 2;
+  animation: float 5s ease-in-out infinite;
+}
+
+.progress-red-triangle {
+  position: absolute;
+  bottom: 10%;
+  left: 15%;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-bottom: 25px solid var(--color-red);
+  transform: rotate(-30deg);
+  z-index: 2;
+  animation: float 4s ease-in-out infinite reverse;
+}
+
+.curvy-line {
+  position: absolute;
+  top: 40%;
+  left: 0;
+  width: 100%;
+  z-index: -1;
+  opacity: 0.5;
+}

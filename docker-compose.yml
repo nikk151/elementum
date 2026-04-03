@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  elementum-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: elementum-frontend-app
+    ports:
+      # Exposes container port 80 to host machine port 8080 as requested
+      - "8080:80"
+    restart: unless-stopped
